@@ -1,0 +1,5 @@
+indicator,hors consensus,résidu vs taux de base,p_unilat_hors consensus,p_unilat_résidu vs taux de base
+similarity_bow,0.18396504781671646,0.15993544733297216,0.005,0.005
+similarity_tfidf,0.17687266250716807,0.17789251629915714,0.005,0.005
+similarity_embeddings,0.2666669410649817,0.21802446747420082,0.005,0.005
+similarity_topics,0.27534732659474076,0.2998028148175627,0.005,0.005

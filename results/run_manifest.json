@@ -1,0 +1,75 @@
+{
+  "raw": {
+    "votes_file": "2026_10_15_votes_ga.xlsx",
+    "votes_sha256": "bc63fde439c90a2fa4140993bbdc5ebaf7d36ef6eb81c7d9a5fc806d6adccbfa",
+    "speakers_sha256": "5c51e01ef7a7bde728cbf64fa374eeffa430603cae04d477d91b48544246245b",
+    "n_speech_files": 1154,
+    "n_speech_candidates": 1154,
+    "votes_shape": [
+      122362,
+      18
+    ]
+  },
+  "params": {
+    "SEED": 42,
+    "MAIN_SESSIONS": [
+      75,
+      76,
+      77,
+      78,
+      79
+    ],
+    "COMPLEMENTARY_SESSIONS": [
+      80
+    ],
+    "INCLUDE_EMERGENCY_SESSIONS": false,
+    "MIN_WORDS_EXCLUDE": 200,
+    "MIN_WORDS_FLAG": 600,
+    "MIN_COMMON_VOTES": 20,
+    "CONSENSUS_THRESHOLD": 0.9,
+    "N_PERM": 999,
+    "N_BOOT": 500,
+    "BALLOT_ID_COL": "undl_id",
+    "K_CHOSEN": 5,
+    "LDA_SEEDS": [
+      0,
+      1,
+      2
+    ],
+    "EMB_MODEL_MAIN": "all-MiniLM-L6-v2",
+    "CHUNK_TARGET_TOKENS": 200,
+    "TFIDF_MAIN": {
+      "text_col": "tok_stop_np",
+      "ngram_range": "(1, 1)",
+      "min_df": "3",
+      "max_df": "0.8",
+      "sublinear_tf": "True"
+    },
+    "LEMMA_BACKEND": "spacy"
+  },
+  "timings_seconds": {
+    "load_votes_excel": 0.0,
+    "preprocessing": 55.8,
+    "bow": 0.4,
+    "tfidf_grid": 6.8,
+    "embeddings_minilm": 56.3,
+    "lda_grid": 57.1,
+    "vote_similarity": 0.0,
+    "mantel_bootstrap": 57.9
+  },
+  "python": "3.13.7",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "numpy": "2.3.2",
+    "pandas": "2.3.2",
+    "scipy": "1.16.1",
+    "scikit-learn": "1.7.1",
+    "matplotlib": "3.10.6",
+    "seaborn": "0.13.2",
+    "sentence-transformers": "6.3.0",
+    "spacy": "3.8.18",
+    "torch": "2.15.0",
+    "openpyxl": "3.1.5"
+  },
+  "n_exclusion_entries": 8
+}

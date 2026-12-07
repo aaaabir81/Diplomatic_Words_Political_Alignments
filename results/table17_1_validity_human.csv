@@ -1,0 +1,5 @@
+,ρ avec jugement « lexical »,ρ avec jugement « semantic »,ρ avec jugement « thematic »,ρ avec jugement « position »
+similarity_bow,,,,
+similarity_tfidf,,,,
+similarity_embeddings,,,,
+similarity_topics,,,,

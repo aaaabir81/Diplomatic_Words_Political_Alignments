@@ -1,0 +1,6 @@
+indicateur,concept,operationnalisation,fiabilité,validité,baseline
+similarity_bow,proximité lexicale brute,cosinus sur comptages de mots,accord min. avec variantes = 0.571,ρ max avec un jugement humain (échantillon stratifié) = à évaluer,baseline
+similarity_tfidf,proximité lexicale pondérée,cosinus TF-IDF (spécification fixée ex ante),accord min. avec variantes = 0.735,ρ max avec un jugement humain (échantillon stratifié) = à évaluer,diff. de ρ vs BoW : -0.013 [IC -0.036 ; 0.012]
+similarity_embeddings,proximité sémantique,cosinus d'embeddings de segments agrégés,accord min. avec variantes = 0.464,ρ max avec un jugement humain (échantillon stratifié) = à évaluer,diff. de ρ vs BoW : 0.079 [IC 0.052 ; 0.109]
+similarity_topics,proximité thématique,1 - racine de la divergence JS entre distributions LDA,accord min. avec variantes = 0.535,ρ max avec un jugement humain (échantillon stratifié) = à évaluer,diff. de ρ vs BoW : n.d.
+vote_similarity,concordance des comportements de vote,part de votes identiques sur les scrutins communs valides,accord min. avec variantes de vote = 0.746,"validité de construit : mesure un comportement, pas une alliance","accord attendu sous marginales, kappa, hors consensus"
