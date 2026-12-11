@@ -1,7 +1,0 @@
-session,n_speeches_eligible,n_speeches_total,n_ballots,n_valid_vote_rows,n_potential_pairs,role,n_countries_speech,n_countries_vote,n_countries_common
-75,190,193,103,18094,17955,principale,193,193,190
-76,190,194,80,14259,17955,principale,194,193,190
-77,189,193,88,15144,17766,principale,193,193,189
-78,188,192,85,14959,17578,principale,192,193,188
-79,188,192,113,19653,17578,principale,192,193,188
-80,187,190,159,28094,17391,complémentaire,190,193,187

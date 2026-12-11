@@ -1,6 +1,0 @@
-topic,label,top_words,mean_share,representative_speeches
-0,T0: ukraine/russia/say,"ukraine, russia, say, want, european, know, child, europe, freedom, never, ago, israel",0.25102696750728704,UKR-s80 (1.00); HUN-s79 (1.00); UKR-s79 (1.00)
-1,T1: republic/africa/azerbaijan,"republic, africa, azerbaijan, african, military, armenia, democratic, territory, terrorism, mali, impose, sovereignty",0.13415686304678046,MLI-s77 (1.00); ERI-s79 (1.00); MLI-s78 (0.99)
-2,T2: palestinian/kingdom/arab,"palestinian, kingdom, arab, sudan, terrorism, iran, israel, syria, comprehensive, east, lebanon, terrorist",0.09771298998688945,YEM-s76 (1.00); YEM-s78 (1.00); KWT-s80 (1.00)
-3,T3: small/island/ocean,"small, island, ocean, pacific, sea, rise, sids, islands, resilience, marine, vulnerability, vulnerable",0.11956034845710996,TUV-s80 (1.00); TUV-s79 (1.00); SLB-s78 (1.00)
-4,T4: africa/african/vaccine,"africa, african, vaccine, implementation, education, inclusive, cent, goals, response, sdg, vulnerable, technology",0.39754283100193316,BWA-s76 (1.00); SLE-s76 (1.00); LSO-s75 (1.00)
