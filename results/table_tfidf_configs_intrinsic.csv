@@ -1,0 +1,9 @@
+config,text_col,ngram_range,min_df,max_df,sublinear_tf,vocab_size,mean_similarity,sd_similarity
+main,tok_stop_np,"(1, 1)",3,0.8,True,14254,0.11794047,0.031598207
+with_protocol,tok_stop,"(1, 1)",3,0.8,True,14314,0.11986206,0.031751525
+no_stopword_removal,tok_light,"(1, 1)",3,0.8,True,14570,0.13572717,0.032042127
+lemma,tok_lemma_stop_np,"(1, 1)",3,0.8,True,10104,0.14320117,0.03673047
+bigrams,tok_stop_np,"(1, 2)",3,0.8,True,71430,0.060624026,0.017340383
+min_df_5,tok_stop_np,"(1, 1)",5,0.8,True,10883,0.12437263,0.03269209
+max_df_0.5,tok_stop_np,"(1, 1)",3,0.5,True,14152,0.096793644,0.02876825
+no_sublinear,tok_stop_np,"(1, 1)",3,0.8,False,14254,0.09077068,0.035081767

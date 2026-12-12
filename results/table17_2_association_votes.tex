@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrrrrlll}
+\toprule
+ & ρ moyen (vote\_similarity) & IC95 bas & IC95 haut & p permutation (unilat.) & ρ hors consensus & ρ résidu vs taux de base & robustesse : accord min. avec variantes & ρ(indicateur, accord attendu) & temps de l'étape (s) & interprétabilité & ressources & limites principales \\
+indicator &  &  &  &  &  &  &  &  &  &  &  &  \\
+\midrule
+similarity\_bow & 0.198 & 0.159 & 0.235 & 0.001 & 0.185 & 0.161 & 0.572 & 0.122 & 0.400 & élevée (mots) & CPU, secondes & dominé par le vocabulaire commun \\
+similarity\_tfidf & 0.170 & 0.135 & 0.210 & 0.001 & 0.171 & 0.175 & 0.735 & 0.053 & 3.600 & élevée (termes contributeurs) & CPU, secondes & noms propres / régions peuvent dominer \\
+similarity\_embeddings & 0.283 & 0.244 & 0.320 & 0.001 & 0.279 & 0.230 & 0.472 & 0.176 & 0.100 & faible (dimensions latentes) & CPU/GPU, minutes ; modèle pré-entraîné & biais du modèle, positions mal captées \\
+similarity\_topics & 0.213 & 0.177 & 0.248 & 0.001 & 0.217 & 0.282 & 0.542 & 0.035 & 56.600 & moyenne (topics à nommer) & CPU, minutes ; stochastique & sensible à K et à la graine \\
+\bottomrule
+\end{tabular}
