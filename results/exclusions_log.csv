@@ -1,9 +1,0 @@
-step,dataset,reason,n_rows,detail
-3.3,speeches,session hors périmètre candidat,0,
-3.3,speeches,texte vide ou < 200 mots,0,[]
-3.5,votes,doublon exact de ligne,0,
-3.5,votes,"même (ms_code, ballot) : ligne redondante (hors doublon exact)",0,
-3.5,votes,votes contradictoires invalidés (conservés comme NaN),0,
-3.5,votes,modalité inattendue invalidée (conservée comme NaN),0,
-4.3,speeches,aucun vote valide pour ce pays dans la session (observateur ou code non apparié),22,"['COD', 'EU', 'PSE', 'VAT', 'VEN']"
-4.3,votes,pays votant sans discours exploitable cette session (hors paires),19,

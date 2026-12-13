@@ -1,8 +1,0 @@
-hypothèse,verdict mécanique
-H1 — similarity_bow,soutenue
-H1 — similarity_tfidf,soutenue
-H1 — similarity_embeddings,soutenue
-H1 — similarity_topics,soutenue
-H2 — embeddings > méthodes lexicales,soutenue
-H3 — paires divergentes (descriptif),HL : 4526 paires (4.350% vs 6.236% sous permutation) ; LH : 4803 paires (4.617% vs 6.237%)
-H4 — variation (exploratoire),pas d'évidence de variation entre sessions
